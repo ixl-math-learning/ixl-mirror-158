@@ -1,0 +1,36 @@
+{"frames": [
+
+{
+	"filename": "gamecell_bg_pattern",
+	"frame": {"x":1,"y":1,"w":776,"h":896},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":776,"h":896},
+	"sourceSize": {"w":776,"h":896}
+},
+{
+	"filename": "gamecell_btn_play",
+	"frame": {"x":1,"y":899,"w":104,"h":104},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":104},
+	"sourceSize": {"w":104,"h":104}
+},
+{
+	"filename": "gamecell_logo",
+	"frame": {"x":107,"y":899,"w":341,"h":95},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":341,"h":95},
+	"sourceSize": {"w":341,"h":95}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "gamecell_atlas.png",
+	"format": "RGBA8888",
+	"size": {"w":778,"h":1004},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:0277ca25a47c26d24ee5edc36ba5a422:7b543492aba2ef6e097ba891f288064e:cca6893b255b2b8e29634f08fd3e1e32$"
+}
+}

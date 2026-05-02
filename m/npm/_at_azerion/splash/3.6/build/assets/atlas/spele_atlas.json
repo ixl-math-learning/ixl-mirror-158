@@ -1,0 +1,36 @@
+{"frames": [
+
+{
+	"filename": "spele_bg_pattern",
+	"frame": {"x":1,"y":1,"w":966,"h":913},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":54,"y":100,"w":966,"h":913},
+	"sourceSize": {"w":1020,"h":1020}
+},
+{
+	"filename": "spele_button",
+	"frame": {"x":397,"y":916,"w":90,"h":91},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":90,"h":91},
+	"sourceSize": {"w":90,"h":91}
+},
+{
+	"filename": "spele_logo",
+	"frame": {"x":1,"y":916,"w":394,"h":155},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":394,"h":155},
+	"sourceSize": {"w":394,"h":155}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "spele_atlas.png",
+	"format": "RGBA8888",
+	"size": {"w":968,"h":1072},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:8fe214fcfe0891b5621d4f03921c0b7d:a6bcbbda86b15b12df8446130147f176:74f20cf744ef60d030768aa58cd6f4ad$"
+}
+}

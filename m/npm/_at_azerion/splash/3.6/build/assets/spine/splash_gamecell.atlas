@@ -1,0 +1,76 @@
+
+splash_gamecell.png
+size: 542,542
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gamecell_glowrim
+  rotate: false
+  xy: 2, 280
+  size: 236, 260
+  orig: 236, 260
+  offset: 0, 0
+  index: -1
+gamecell_glowtop
+  rotate: false
+  xy: 344, 37
+  size: 123, 65
+  orig: 123, 65
+  offset: 0, 0
+  index: -1
+gamecell_logo_base
+  rotate: false
+  xy: 2, 46
+  size: 201, 232
+  orig: 201, 232
+  offset: 0, 0
+  index: -1
+gamecell_shine_01
+  rotate: true
+  xy: 205, 14
+  size: 112, 137
+  orig: 112, 137
+  offset: 0, 0
+  index: -1
+gamecell_shine_02
+  rotate: false
+  xy: 401, 230
+  size: 137, 150
+  orig: 137, 150
+  offset: 0, 0
+  index: -1
+gamecell_shine_03
+  rotate: false
+  xy: 240, 388
+  size: 159, 152
+  orig: 159, 152
+  offset: 0, 0
+  index: -1
+gamecell_shine_04
+  rotate: false
+  xy: 240, 252
+  size: 159, 134
+  orig: 159, 134
+  offset: 0, 0
+  index: -1
+gamecell_shine_05
+  rotate: false
+  xy: 205, 128
+  size: 158, 122
+  orig: 158, 122
+  offset: 0, 0
+  index: -1
+gamecell_shine_06
+  rotate: true
+  xy: 401, 382
+  size: 158, 139
+  orig: 158, 139
+  offset: 0, 0
+  index: -1
+gamecell_shine_07
+  rotate: false
+  xy: 365, 104
+  size: 137, 124
+  orig: 137, 124
+  offset: 0, 0
+  index: -1

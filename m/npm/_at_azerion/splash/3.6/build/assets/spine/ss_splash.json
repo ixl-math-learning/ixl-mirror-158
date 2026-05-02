@@ -1,0 +1,1834 @@
+{
+"skeleton": { "hash": "4zqS47KYnbmHWUkXFFtn/c7JfMc", "spine": "3.2.01", "width": 679.2, "height": 280.99, "images": "./ASSETS/" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "jelly01", "parent": "root", "x": -273.11, "y": -82.77 },
+	{ "name": "jelly02", "parent": "root", "x": -145.17, "y": -88.49 },
+	{ "name": "jelly03", "parent": "root", "x": 127.59, "y": -88.99 },
+	{ "name": "jelly04", "parent": "root", "x": 224.77, "y": -77.75 },
+	{ "name": "jelly05", "parent": "root", "x": 308.18, "y": -83.08 },
+	{ "name": "jelly01_body", "parent": "jelly01", "length": 54.33, "rotation": 90.13, "x": 0.23, "y": 0.67 },
+	{ "name": "jelly01_eyeball_left", "parent": "jelly01_body", "x": 16.78, "y": 6.45 },
+	{ "name": "jelly01_eyeball_right", "parent": "jelly01_body", "x": 16.75, "y": -8.1 },
+	{ "name": "jelly01_hands", "parent": "jelly01_body", "length": 14.17, "rotation": -0.66, "x": -6.75, "y": 0.66 },
+	{ "name": "jelly02_body", "parent": "jelly02", "length": 45.69, "rotation": 89.43, "x": -0.18, "y": -0.56 },
+	{ "name": "jelly02_arm", "parent": "jelly02_body", "length": 23.03, "rotation": -48.77, "x": 22.02, "y": -30.24 },
+	{ "name": "jelly02_eyes", "parent": "jelly02_body", "x": 31.16, "y": -2.83 },
+	{ "name": "jelly02_hat", "parent": "jelly02_body", "length": 65.92, "rotation": -55.1, "x": 31.71, "y": 32.34 },
+	{ "name": "jelly02_mouth", "parent": "jelly02_body", "x": 9.79, "y": 6.14 },
+	{ "name": "jelly03_body", "parent": "jelly03", "length": 72.08, "rotation": 85.07, "x": 0.39, "y": -1.26 },
+	{ "name": "jelly03_arm", "parent": "jelly03_body", "length": 36.33, "rotation": 75.01, "x": 32.3, "y": 32.48 },
+	{ "name": "jelly03_eyes", "parent": "jelly03_body", "x": 43.11, "y": 16.67 },
+	{ "name": "jelly03_mouth", "parent": "jelly03_body", "length": 20.21, "rotation": 1.1, "x": 5.21, "y": 5.3 },
+	{ "name": "jelly04_body", "parent": "jelly04", "length": 33.31, "rotation": 90.9, "x": -0.37, "y": -0.26 },
+	{ "name": "jelly04_brow_left", "parent": "jelly04_body", "x": 27.45, "y": 8.2 },
+	{ "name": "jelly04_brow_right", "parent": "jelly04_body", "x": 33.31, "y": -11.45 },
+	{ "name": "jelly04_eyes", "parent": "jelly04_body", "x": 18.77, "y": 5.69 },
+	{ "name": "jelly04_hand", "parent": "jelly04_body", "length": 30.36, "rotation": -7.91, "x": 9.54, "y": -31.52 },
+	{ "name": "jelly04_hat", "parent": "jelly04_body", "length": 30.56, "rotation": 13.44, "x": 33.31 },
+	{ "name": "jelly04_moustache", "parent": "jelly04_body", "length": 11.8, "rotation": 179.09, "x": 11.28 },
+	{ "name": "jelly05_body", "parent": "jelly05", "length": 40.77, "rotation": 84.33, "x": -0.44, "y": 0.38 },
+	{ "name": "jelly05_brow", "parent": "jelly05_body", "x": 35.26, "y": 11.42 },
+	{ "name": "jelly05_eyeball", "parent": "jelly05_body", "x": 21.2, "y": 11.32 },
+	{ "name": "jelly05_hat", "parent": "jelly05_body", "length": 23.08, "rotation": -4.78, "x": 39.9, "y": -1.05 },
+	{ "name": "jelly05_hook", "parent": "jelly05_body", "length": 16.78, "rotation": 71.31, "x": 10.89, "y": 19.03 },
+	{ "name": "jelly05_moustache", "parent": "jelly05_body", "length": 9.22, "rotation": 173.57, "x": 10.97, "y": 1.89 },
+	{ "name": "jelly05_tarp", "parent": "jelly05_body", "length": 15.48, "rotation": -130.17, "x": 32.04, "y": -19.63 },
+	{ "name": "logo", "parent": "root", "y": 56.09 }
+],
+"slots": [
+	{ "name": "logo_shine", "bone": "root", "attachment": "logo_shine" },
+	{ "name": "logo", "bone": "logo", "attachment": "logo" },
+	{ "name": "jelly04_shadow", "bone": "jelly04", "attachment": "jelly04_shadow" },
+	{ "name": "jelly04_hat_back", "bone": "jelly04_hat", "attachment": "jelly04_hat_back" },
+	{ "name": "jelly03_shadow", "bone": "jelly03", "attachment": "jelly03_shadow" },
+	{ "name": "jelly02_shadow", "bone": "jelly02", "attachment": "jelly02_shadow" },
+	{ "name": "jelly01_shadow", "bone": "jelly01", "attachment": "jelly01_shadow" },
+	{ "name": "jelly01_body", "bone": "jelly01_body", "attachment": "jelly01_body" },
+	{ "name": "jelly05_tarp", "bone": "jelly05_tarp", "attachment": "jelly05_tarp" },
+	{ "name": "jelly01_eyeball", "bone": "jelly01_eyeball_left", "attachment": "jelly01_eyeball" },
+	{ "name": "jelly01_eyeball2", "bone": "jelly01_eyeball_right", "attachment": "jelly01_eyeball" },
+	{ "name": "jelly01_eyes_closed", "bone": "jelly01_body" },
+	{ "name": "jelly01_hands", "bone": "jelly01_hands", "attachment": "jelly01_hands" },
+	{ "name": "jelly02_arm", "bone": "jelly02_arm", "attachment": "jelly02_arm" },
+	{ "name": "jelly02_body", "bone": "jelly02_body", "attachment": "jelly02_body" },
+	{ "name": "jelly05_hat_back", "bone": "jelly05_hat", "attachment": "jelly05_hat_back" },
+	{ "name": "jelly02_eyeballs", "bone": "jelly02_eyes", "attachment": "jelly02_eyeballs" },
+	{ "name": "jelly02_eyesclosed", "bone": "jelly02_body" },
+	{ "name": "jelly05_shadow", "bone": "jelly05", "attachment": "jelly05_shadow" },
+	{ "name": "jelly02_hat", "bone": "jelly02_hat", "attachment": "jelly02_hat" },
+	{ "name": "jelly02_mouth", "bone": "jelly02_mouth", "attachment": "jelly02_mouth" },
+	{ "name": "jelly03_arm", "bone": "jelly03_arm", "attachment": "jelly03_arm" },
+	{ "name": "jelly03_body", "bone": "jelly03_body", "attachment": "jelly03_body" },
+	{ "name": "jelly03_eyes", "bone": "jelly03_eyes", "attachment": "jelly03_eyes" },
+	{ "name": "jelly03_mouth", "bone": "jelly03_mouth", "attachment": "jelly03_mouth" },
+	{ "name": "jelly04_body", "bone": "jelly04_body", "attachment": "jelly04_body" },
+	{ "name": "jelly04_eyeballs", "bone": "jelly04_eyes", "attachment": "jelly04_eyeballs" },
+	{ "name": "jelly04_eyes01", "bone": "jelly04_body" },
+	{ "name": "jelly04_hat_front", "bone": "jelly04_hat", "attachment": "jelly04_hat_front" },
+	{ "name": "jelly04_moustache", "bone": "jelly04_moustache", "attachment": "jelly04_moustache" },
+	{ "name": "jelly04_hand", "bone": "jelly04_hand", "attachment": "jelly04_hand" },
+	{ "name": "jelly04_brow", "bone": "jelly04_brow_right", "attachment": "jelly04_brow" },
+	{ "name": "jelly04_brow2", "bone": "jelly04_brow_left", "attachment": "jelly04_brow" },
+	{ "name": "jelly05_arm", "bone": "jelly05_hook", "attachment": "jelly05_arm" },
+	{ "name": "jelly05_body", "bone": "jelly05_body", "attachment": "jelly05_body" },
+	{ "name": "jelly05_brow", "bone": "jelly05_brow", "attachment": "jelly05_brow" },
+	{ "name": "jelly05_eyeball", "bone": "jelly05_eyeball", "attachment": "jelly05_eyeball" },
+	{ "name": "jelly05_hat_front", "bone": "jelly05_hat", "attachment": "jelly05_hat_front" },
+	{ "name": "jelly05_moustache", "bone": "jelly05_moustache", "attachment": "jelly05_moustache" }
+],
+"skins": {
+	"default": {
+		"jelly01_body": {
+			"jelly01_body": { "x": 24.13, "y": -0.09, "rotation": -90.13, "width": 55, "height": 63 }
+		},
+		"jelly01_eyeball": {
+			"jelly01_eyeball": { "x": -0.23, "y": 0.1, "rotation": -90.13, "width": 10, "height": 10 }
+		},
+		"jelly01_eyeball2": {
+			"jelly01_eyeball": { "x": -0.25, "y": 0.34, "rotation": -90.13, "width": 10, "height": 10 }
+		},
+		"jelly01_eyes_closed": {
+			"jelly01_eyes01": { "x": 20.28, "y": -0.32, "rotation": -90.13, "width": 36, "height": 20 },
+			"jelly01_eyes02": { "x": 20.22, "y": 0.23, "rotation": -90.13, "width": 37, "height": 20 },
+			"jelly01_eyes03": { "x": 20.47, "y": -0.03, "rotation": -90.13, "width": 37, "height": 20 }
+		},
+		"jelly01_hands": {
+			"jelly01_hands": { "x": 5.77, "y": -0.88, "rotation": -89.47, "width": 36, "height": 19 }
+		},
+		"jelly01_shadow": {
+			"jelly01_shadow": { "x": -0.41, "y": -0.82, "width": 97, "height": 28 }
+		},
+		"jelly02_arm": {
+			"jelly02_arm": { "x": -2.05, "y": 42.12, "rotation": -40.66, "width": 147, "height": 73 }
+		},
+		"jelly02_body": {
+			"jelly02_body": { "x": 31.77, "y": 4.23, "rotation": -89.43, "width": 71, "height": 71 }
+		},
+		"jelly02_eyeballs": {
+			"jelly02_eyeballs": { "x": 0.37, "y": -7.54, "rotation": -89.43, "width": 27, "height": 13 }
+		},
+		"jelly02_eyesclosed": {
+			"jelly02_eyes01": { "x": 27.49, "y": -7.57, "rotation": -89.43, "width": 38, "height": 26 },
+			"jelly02_eyes02": { "x": 27.49, "y": -7.57, "rotation": -89.43, "width": 39, "height": 26 },
+			"jelly02_eyes03": { "x": 27.49, "y": -7.57, "rotation": -89.43, "width": 39, "height": 26 }
+		},
+		"jelly02_hat": {
+			"jelly02_hat": { "x": 40.59, "y": 2.78, "rotation": -34.33, "width": 75, "height": 54 }
+		},
+		"jelly02_mouth": {
+			"jelly02_mouth": { "x": 2.65, "y": -4.05, "rotation": -89.43, "width": 30, "height": 14 }
+		},
+		"jelly02_shadow": {
+			"jelly02_shadow": { "x": -1.8, "y": 0.54, "rotation": 2.75, "width": 154, "height": 34 }
+		},
+		"jelly03_arm": {
+			"jelly03_arm": { "x": 19.12, "y": -1.75, "rotation": -160.08, "width": 38, "height": 22 }
+		},
+		"jelly03_body": {
+			"jelly03_body": { "x": 34.72, "y": -4.87, "rotation": -85.07, "width": 80, "height": 80 }
+		},
+		"jelly03_eyes": {
+			"jelly03_eyes": { "x": -2.94, "y": -13.09, "rotation": -85.07, "width": 48, "height": 16 }
+		},
+		"jelly03_mouth": {
+			"jelly03_mouth": { "x": 10.45, "y": -5.27, "rotation": -87.25, "width": 49, "height": 27 }
+		},
+		"jelly03_shadow": {
+			"jelly03_shadow": { "x": 0.29, "y": -4.1, "width": 137, "height": 30 }
+		},
+		"jelly04_body": {
+			"jelly04_body": { "x": 18.87, "y": -6.3, "rotation": -90.9, "width": 55, "height": 54 }
+		},
+		"jelly04_brow": {
+			"jelly04_brow": { "x": 0.59, "y": -0.3, "rotation": -90.9, "width": 17, "height": 12 }
+		},
+		"jelly04_brow2": {
+			"jelly04_brow": { "x": 0.35, "y": 0.67, "scaleX": -1, "rotation": -90.9, "width": 17, "height": 12 }
+		},
+		"jelly04_eyeballs": {
+			"jelly04_eyeballs": { "x": -0.31, "y": -6.71, "rotation": -90.9, "width": 22, "height": 8 }
+		},
+		"jelly04_eyes01": {
+			"jelly04_eyes01": { "x": 17.92, "y": -0.79, "rotation": -90.9, "width": 30, "height": 17 },
+			"jelly04_eyes02": { "x": 17.92, "y": -0.79, "rotation": -90.9, "width": 30, "height": 17 },
+			"jelly04_eyes03": { "x": 17.92, "y": -0.79, "rotation": -90.9, "width": 30, "height": 17 }
+		},
+		"jelly04_hand": {
+			"jelly04_hand": { "x": 10.87, "y": -2.53, "rotation": -82.99, "width": 21, "height": 55 }
+		},
+		"jelly04_hat_back": {
+			"jelly04_hat_back": { "x": -2.82, "y": -1.02, "rotation": -104.35, "width": 75, "height": 13 }
+		},
+		"jelly04_hat_front": {
+			"jelly04_hat_front": { "x": 13.06, "y": -5.08, "rotation": -104.35, "width": 75, "height": 39 }
+		},
+		"jelly04_moustache": {
+			"jelly04_moustache": { "x": 4.69, "y": 0.7, "rotation": 90, "width": 52, "height": 12 }
+		},
+		"jelly04_shadow": {
+			"jelly04_shadow": { "x": 6.38, "y": -6.81, "width": 105, "height": 23 }
+		},
+		"jelly05_arm": {
+			"jelly05_arm": { "x": 12.83, "y": -4.04, "rotation": -155.64, "width": 22, "height": 29 }
+		},
+		"jelly05_body": {
+			"jelly05_body": { "x": 24.34, "y": -0.1, "rotation": -84.33, "width": 46, "height": 51 }
+		},
+		"jelly05_brow": {
+			"jelly05_brow": { "x": -0.75, "y": -0.25, "rotation": -84.33, "width": 15, "height": 10 }
+		},
+		"jelly05_eyeball": {
+			"jelly05_eyeball": { "x": -0.06, "y": -0.82, "rotation": -84.33, "width": 8, "height": 8 }
+		},
+		"jelly05_hat_back": {
+			"jelly05_hat_back": { "x": -1.02, "y": -1.26, "rotation": -79.55, "width": 59, "height": 16 }
+		},
+		"jelly05_hat_front": {
+			"jelly05_hat_front": { "x": 7.85, "y": -0.14, "rotation": -79.55, "width": 63, "height": 34 }
+		},
+		"jelly05_moustache": {
+			"jelly05_moustache": { "x": 2.74, "y": 1.17, "rotation": 102.09, "width": 29, "height": 9 }
+		},
+		"jelly05_shadow": {
+			"jelly05_shadow": { "x": -0.01, "y": 0.25, "width": 98, "height": 23 }
+		},
+		"jelly05_tarp": {
+			"jelly05_tarp": { "x": 9.98, "y": -0.48, "rotation": 45.84, "width": 16, "height": 19 }
+		},
+		"logo": {
+			"logo": { "x": 3.4, "y": -19.43, "width": 552, "height": 211 }
+		},
+		"logo_shine": {
+			"logo_shine": { "y": 34.84, "width": 602, "height": 275 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"jelly01_body": {
+				"attachment": [
+					{ "time": 0, "name": "jelly01_body" }
+				]
+			},
+			"jelly01_eyeball": {
+				"attachment": [
+					{ "time": 0, "name": "jelly01_eyeball" }
+				]
+			},
+			"jelly01_eyeball2": {
+				"attachment": [
+					{ "time": 0, "name": "jelly01_eyeball" }
+				]
+			},
+			"jelly01_eyes_closed": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.4, "name": null },
+					{ "time": 1.6666, "name": "jelly01_eyes01" },
+					{ "time": 1.7, "name": "jelly01_eyes02" },
+					{ "time": 1.7333, "name": "jelly01_eyes03" },
+					{ "time": 1.8, "name": "jelly01_eyes02" },
+					{ "time": 1.8333, "name": "jelly01_eyes01" },
+					{ "time": 1.8666, "name": null }
+				]
+			},
+			"jelly01_hands": {
+				"attachment": [
+					{ "time": 0, "name": "jelly01_hands" }
+				]
+			},
+			"jelly01_shadow": {
+				"attachment": [
+					{ "time": 0, "name": "jelly01_shadow" }
+				]
+			},
+			"jelly02_arm": {
+				"attachment": [
+					{ "time": 0, "name": "jelly02_arm" }
+				]
+			},
+			"jelly02_body": {
+				"attachment": [
+					{ "time": 0, "name": "jelly02_body" }
+				]
+			},
+			"jelly02_eyeballs": {
+				"attachment": [
+					{ "time": 0, "name": "jelly02_eyeballs" }
+				]
+			},
+			"jelly02_eyesclosed": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 1.4, "name": "jelly02_eyes01" },
+					{ "time": 1.4333, "name": "jelly02_eyes02" },
+					{ "time": 1.4666, "name": "jelly02_eyes03" },
+					{ "time": 1.5333, "name": "jelly02_eyes02" },
+					{ "time": 1.5666, "name": "jelly02_eyes01" },
+					{ "time": 1.6, "name": null },
+					{ "time": 3.1333, "name": "jelly02_eyes01" },
+					{ "time": 3.1666, "name": "jelly02_eyes02" },
+					{ "time": 3.2, "name": "jelly02_eyes03" },
+					{ "time": 3.2666, "name": "jelly02_eyes02" },
+					{ "time": 3.3, "name": "jelly02_eyes01" },
+					{ "time": 3.3333, "name": null }
+				]
+			},
+			"jelly02_hat": {
+				"attachment": [
+					{ "time": 0, "name": "jelly02_hat" }
+				]
+			},
+			"jelly02_mouth": {
+				"attachment": [
+					{ "time": 0, "name": "jelly02_mouth" }
+				]
+			},
+			"jelly02_shadow": {
+				"attachment": [
+					{ "time": 0, "name": "jelly02_shadow" }
+				]
+			},
+			"jelly03_arm": {
+				"attachment": [
+					{ "time": 0, "name": "jelly03_arm" }
+				]
+			},
+			"jelly03_body": {
+				"attachment": [
+					{ "time": 0, "name": "jelly03_body" }
+				]
+			},
+			"jelly03_eyes": {
+				"attachment": [
+					{ "time": 0, "name": "jelly03_eyes" }
+				]
+			},
+			"jelly03_mouth": {
+				"attachment": [
+					{ "time": 0, "name": "jelly03_mouth" }
+				]
+			},
+			"jelly03_shadow": {
+				"attachment": [
+					{ "time": 0, "name": "jelly03_shadow" }
+				]
+			},
+			"jelly04_body": {
+				"attachment": [
+					{ "time": 0, "name": "jelly04_body" }
+				]
+			},
+			"jelly04_brow": {
+				"attachment": [
+					{ "time": 0, "name": "jelly04_brow" }
+				]
+			},
+			"jelly04_brow2": {
+				"attachment": [
+					{ "time": 0, "name": "jelly04_brow" }
+				]
+			},
+			"jelly04_eyeballs": {
+				"attachment": [
+					{ "time": 0, "name": "jelly04_eyeballs" }
+				]
+			},
+			"jelly04_eyes01": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0333, "name": "jelly04_eyes01" },
+					{ "time": 0.0666, "name": "jelly04_eyes02" },
+					{ "time": 0.1, "name": "jelly04_eyes03" },
+					{ "time": 0.1666, "name": "jelly04_eyes02" },
+					{ "time": 0.2, "name": "jelly04_eyes01" },
+					{ "time": 0.2333, "name": null },
+					{ "time": 1.4333, "name": "jelly04_eyes01" },
+					{ "time": 1.4666, "name": "jelly04_eyes02" },
+					{ "time": 1.5, "name": "jelly04_eyes03" },
+					{ "time": 1.5666, "name": "jelly04_eyes02" },
+					{ "time": 1.6, "name": "jelly04_eyes01" },
+					{ "time": 1.6333, "name": null },
+					{ "time": 1.6666, "name": "jelly04_eyes01" },
+					{ "time": 1.7, "name": "jelly04_eyes02" },
+					{ "time": 1.7333, "name": "jelly04_eyes03" },
+					{ "time": 1.8, "name": "jelly04_eyes02" },
+					{ "time": 1.8333, "name": "jelly04_eyes01" },
+					{ "time": 1.8666, "name": null },
+					{ "time": 3.3333, "name": "jelly04_eyes01" },
+					{ "time": 3.3666, "name": "jelly04_eyes02" },
+					{ "time": 3.4, "name": "jelly04_eyes03" },
+					{ "time": 3.4666, "name": "jelly04_eyes02" },
+					{ "time": 3.5, "name": "jelly04_eyes01" },
+					{ "time": 3.5333, "name": null }
+				]
+			},
+			"jelly04_hand": {
+				"attachment": [
+					{ "time": 0, "name": "jelly04_hand" }
+				]
+			},
+			"jelly04_hat_back": {
+				"attachment": [
+					{ "time": 0, "name": "jelly04_hat_back" }
+				]
+			},
+			"jelly04_hat_front": {
+				"attachment": [
+					{ "time": 0, "name": "jelly04_hat_front" }
+				]
+			},
+			"jelly04_moustache": {
+				"attachment": [
+					{ "time": 0, "name": "jelly04_moustache" }
+				]
+			},
+			"jelly04_shadow": {
+				"attachment": [
+					{ "time": 0, "name": "jelly04_shadow" }
+				]
+			},
+			"jelly05_arm": {
+				"attachment": [
+					{ "time": 0, "name": "jelly05_arm" }
+				]
+			},
+			"jelly05_body": {
+				"attachment": [
+					{ "time": 0, "name": "jelly05_body" }
+				]
+			},
+			"jelly05_brow": {
+				"attachment": [
+					{ "time": 0, "name": "jelly05_brow" }
+				]
+			},
+			"jelly05_eyeball": {
+				"attachment": [
+					{ "time": 0, "name": "jelly05_eyeball" }
+				]
+			},
+			"jelly05_hat_back": {
+				"attachment": [
+					{ "time": 0, "name": "jelly05_hat_back" }
+				]
+			},
+			"jelly05_hat_front": {
+				"attachment": [
+					{ "time": 0, "name": "jelly05_hat_front" }
+				]
+			},
+			"jelly05_moustache": {
+				"attachment": [
+					{ "time": 0, "name": "jelly05_moustache" }
+				]
+			},
+			"jelly05_shadow": {
+				"attachment": [
+					{ "time": 0, "name": "jelly05_shadow" }
+				]
+			},
+			"jelly05_tarp": {
+				"attachment": [
+					{ "time": 0, "name": "jelly05_tarp" }
+				]
+			},
+			"logo": {
+				"attachment": [
+					{ "time": 0, "name": "logo" }
+				]
+			},
+			"logo_shine": {
+				"attachment": [
+					{ "time": 0, "name": "logo_shine" }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly01": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly01_body": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.5, "angle": -1.51 },
+					{ "time": 0.7666, "angle": 1.28 },
+					{ "time": 0.9666, "angle": 0.34 },
+					{ "time": 1.3, "angle": 3.57 },
+					{ "time": 1.5666, "angle": -0.5 },
+					{ "time": 2.0666, "angle": -3.01 },
+					{ "time": 2.4333, "angle": 1.59 },
+					{ "time": 2.6, "angle": 3.85 },
+					{ "time": 2.7666, "angle": 0.59 },
+					{ "time": 3.1666, "angle": -3.34 },
+					{ "time": 3.5333, "angle": 2.05 },
+					{ "time": 4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{
+						"time": 0,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"x": 1.036,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3,
+						"x": 1.036,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 1, "y": 1 }
+				]
+			},
+			"jelly01_eyeball_left": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.3333,
+						"x": -1.5,
+						"y": 1.52,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.6666,
+						"x": -1.51,
+						"y": -1.08,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8333,
+						"x": -1.71,
+						"y": 0.87,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.3333,
+						"x": -1.29,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"x": -0.2,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.5,
+						"x": -0.84,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.9,
+						"x": -1.06,
+						"y": -0.86,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.1,
+						"x": -1.26,
+						"y": 0.87,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.4333,
+						"x": -1.48,
+						"y": -0.43,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.7333,
+						"x": -0.61,
+						"y": 0.43,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly01_eyeball_right": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.3333,
+						"x": -1.5,
+						"y": 1.52,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.6666,
+						"x": -1.51,
+						"y": -1.08,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8333,
+						"x": -1.71,
+						"y": 0.87,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.3333,
+						"x": -1.29,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"x": -0.2,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.5,
+						"x": -0.84,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.9,
+						"x": -1.06,
+						"y": -0.86,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.1,
+						"x": -1.26,
+						"y": 0.87,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.4333,
+						"x": -1.48,
+						"y": -0.43,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.7333,
+						"x": -0.61,
+						"y": 0.43,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly01_hands": {
+				"rotate": [
+					{
+						"time": 0,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.3333,
+						"angle": 5.89,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.5,
+						"angle": -3,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8333,
+						"angle": 6.47,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.3333,
+						"angle": -1.95,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.8333,
+						"angle": 6.27,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"angle": -0.98,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.5,
+						"angle": 3.12,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.9,
+						"angle": -4.93,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.1,
+						"angle": 0.93,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.4333,
+						"angle": 6.36,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.6333,
+						"angle": -2.55,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.268, 0, 0.618, 0.41 ]
+					},
+					{
+						"time": 0.2,
+						"x": -0.57,
+						"y": -0.87,
+						"curve": [ 0.344, 0.37, 0.757, 1 ]
+					},
+					{
+						"time": 0.6666,
+						"x": -2.38,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.0333,
+						"x": -0.23,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5,
+						"x": 1.07,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9666,
+						"x": -0.92,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.1,
+						"x": 0.62,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.5666,
+						"x": -1.11,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.9666,
+						"x": 0.38,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.4,
+						"x": -0.91,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.7333,
+						"x": 1.06,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly02": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly02_body": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{
+						"time": 0,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"x": 1.022,
+						"y": 1.009,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3,
+						"x": 1.022,
+						"y": 1.009,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 1, "y": 1 }
+				]
+			},
+			"jelly02_hat": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.6666, "angle": -2.74, "curve": "stepped" },
+					{
+						"time": 1.5,
+						"angle": -2.74,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.6666,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.3333,
+						"angle": -0.94,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly02_mouth": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly02_arm": {
+				"rotate": [
+					{
+						"time": 0,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.1666,
+						"angle": 5.66,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.3333,
+						"angle": -3.1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.3333,
+						"angle": 1.42,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly02_eyes": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"x": -2.25,
+						"y": -1.38,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly03": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly03_body": {
+				"rotate": [
+					{
+						"time": 0,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"angle": -1.27,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{
+						"time": 0,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"x": 1.029,
+						"y": 1.006,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3,
+						"x": 1.029,
+						"y": 1.006,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 1, "y": 1 }
+				]
+			},
+			"jelly03_eyes": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.6666,
+						"x": 2.14,
+						"y": 0.42,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.3333,
+						"x": -0.3,
+						"y": 0.83,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"x": 0.77,
+						"y": 1.17,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.6666,
+						"x": -0.51,
+						"y": 1.04,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.3333,
+						"x": 0.8,
+						"y": 0.94,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly03_mouth": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8,
+						"x": 2.14,
+						"y": 0.42,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.4666,
+						"x": -0.3,
+						"y": 0.83,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.1666,
+						"x": 0.77,
+						"y": 1.17,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.7666,
+						"x": -0.51,
+						"y": 1.04,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.4333,
+						"x": 0.8,
+						"y": 0.94,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly03_arm": {
+				"rotate": [
+					{
+						"time": 0,
+						"angle": 47.09,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.1666,
+						"angle": -3,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.2666,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"angle": 9.81,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"angle": 4.51,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3,
+						"angle": 10.14,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "angle": 6.74 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": -9.89,
+						"y": -14.44,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{
+						"time": 0,
+						"x": 0.391,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.1666,
+						"x": 1.036,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.2666, "x": 1, "y": 1 }
+				]
+			},
+			"jelly04": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly04_body": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{
+						"time": 0,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"x": 1.028,
+						"y": 1.005,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 1, "y": 1 }
+				]
+			},
+			"jelly04_hat": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.8333, "angle": -1.34 },
+					{ "time": 2.3333, "angle": 2.15 },
+					{ "time": 4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": -1.6, "y": 0.02 },
+					{ "time": 2.3333, "x": -0.81, "y": 0.01 },
+					{ "time": 4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly04_hand": {
+				"rotate": [
+					{
+						"time": 0,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.5,
+						"angle": -1.59,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5,
+						"angle": 1.33,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6333,
+						"angle": -15.63,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.7666,
+						"angle": -9.14,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.8666,
+						"angle": -14.97,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9333,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.8666,
+						"angle": -3,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly04_moustache": {
+				"rotate": [
+					{
+						"time": 0,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.3333,
+						"angle": -358.08,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"angle": -1.48,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.1666,
+						"angle": -354.32,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.3,
+						"angle": -1.04,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.4333,
+						"angle": -356.16,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5666,
+						"angle": 0.67,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.3333,
+						"angle": -357.43,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.3,
+						"angle": -0.07,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.6666,
+						"x": -0.86,
+						"y": 0.01,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"x": -0.01,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3,
+						"x": -0.98,
+						"y": 0.01,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly04_brow_left": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 1.9,
+						"y": -0.03,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.3333,
+						"x": -1.69,
+						"y": 0.02,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.5, "x": 0.42, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly04_brow_right": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 1.6666, "angle": -2.72 }
+				],
+				"translate": [
+					{ "time": 0, "x": -3.39, "y": 0.05 },
+					{ "time": 0.5, "x": 1.26, "y": -0.02 },
+					{ "time": 1.6666, "x": -0.05, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly04_eyes": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{
+						"time": 0.3333,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.5, "angle": 1.77 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 0.3333,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.5, "x": -0.35, "y": -3.45, "curve": "stepped" },
+					{
+						"time": 1.5,
+						"x": -0.35,
+						"y": -3.45,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.3333,
+						"x": -0.07,
+						"y": -2.38,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.3333,
+						"x": -0.86,
+						"y": -2.92,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly05": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly05_body": {
+				"rotate": [
+					{
+						"time": 0,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.1666,
+						"angle": -0.99,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.1666,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.1666,
+						"angle": -0.99,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{
+						"time": 0,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"x": 1.016,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3,
+						"x": 1.016,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 1, "y": 1 }
+				]
+			},
+			"jelly05_tarp": {
+				"rotate": [
+					{
+						"time": 0,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8333,
+						"angle": -10.28,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6666,
+						"angle": -4.67,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.6666,
+						"angle": -9.1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.3333,
+						"angle": -5.27,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8333,
+						"x": -2.21,
+						"y": 0.29,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6666,
+						"x": -0.74,
+						"y": 0.27,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.6666,
+						"x": -3.28,
+						"y": 0.18,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.3333,
+						"x": -0.16,
+						"y": -0.01,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly05_hat": {
+				"rotate": [
+					{
+						"time": 0,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.6666,
+						"angle": -3.88,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"angle": 0.85,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.8333,
+						"angle": -2.6,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.8333,
+						"angle": -6.33,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"x": -1.44,
+						"y": 0.03,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.8333,
+						"x": -0.8,
+						"y": -0.1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.8333,
+						"x": -1.84,
+						"y": -0.01,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly05_hook": {
+				"rotate": [
+					{
+						"time": 0,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.5,
+						"angle": 16.66,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"angle": -6.43,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.3333,
+						"angle": 11.08,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"angle": 8.57,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.6666,
+						"angle": -5.19,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.3333,
+						"angle": 9.12,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.6666,
+						"x": -0.89,
+						"y": 0.08,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.0666,
+						"x": 2.83,
+						"y": -0.19,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.4666,
+						"x": 0.98,
+						"y": 0.49,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"x": 2.1,
+						"y": 0.06,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.7666,
+						"x": 2.51,
+						"y": -0.42,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.3666,
+						"x": 0.77,
+						"y": 0.81,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly05_brow": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.6666,
+						"x": -2.8,
+						"y": -0.31,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.3333,
+						"x": 0.13,
+						"y": 0.83,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.1333,
+						"x": -2.48,
+						"y": 1.83,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.8666,
+						"x": -0.43,
+						"y": 1.72,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.4333,
+						"x": 1.46,
+						"y": 0.01,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly05_eyeball": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -1.1, "y": -2.74, "curve": "stepped" },
+					{ "time": 0.5, "x": -1.1, "y": -2.74 },
+					{ "time": 0.6666, "x": -1.45, "y": 0.86 },
+					{ "time": 1.5, "x": -2.05, "y": 1.13 },
+					{ "time": 2.8, "x": -1.48, "y": 1.08, "curve": "stepped" },
+					{ "time": 3.6666, "x": -1.48, "y": 1.08 },
+					{ "time": 4, "x": -1.1, "y": -2.74 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"jelly05_moustache": {
+				"rotate": [
+					{
+						"time": 0,
+						"angle": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8333,
+						"angle": 2.76,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.7333,
+						"angle": -2.13,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.2666,
+						"angle": 2.95,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.3666,
+						"angle": -4.99,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.4666,
+						"angle": 1.95,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.6,
+						"angle": -5.69,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.8666,
+						"angle": -1.97,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"logo": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.939, "y": 0.939 },
+					{ "time": 4, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"drawOrder": [
+			{ "time": 0 }
+		]
+	}
+}
+}

@@ -1,0 +1,36 @@
+{"frames": [
+
+{
+	"filename": "bg_pattern",
+	"frame": {"x":1,"y":1,"w":853,"h":619},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":853,"h":619},
+	"sourceSize": {"w":853,"h":619}
+},
+{
+	"filename": "btn",
+	"frame": {"x":367,"y":622,"w":116,"h":121},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":116,"h":121},
+	"sourceSize": {"w":116,"h":121}
+},
+{
+	"filename": "mascotte",
+	"frame": {"x":1,"y":622,"w":364,"h":316},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":364,"h":316},
+	"sourceSize": {"w":364,"h":316}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "admeen_atlas.png",
+	"format": "RGBA8888",
+	"size": {"w":855,"h":939},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:5fb4c16568157a213b3cc1ec8beea7c7:05bd7b882554d99c4433ea38be163b31:d9111c4f6eb2f32b842ad1cbefee5c17$"
+}
+}

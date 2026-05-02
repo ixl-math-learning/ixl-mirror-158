@@ -1,0 +1,36 @@
+{"frames": [
+
+{
+	"filename": "bg_pattern",
+	"frame": {"x":1,"y":1,"w":531,"h":478},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":64,"y":83,"w":531,"h":478},
+	"sourceSize": {"w":600,"h":600}
+},
+{
+	"filename": "button",
+	"frame": {"x":534,"y":361,"w":119,"h":121},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":119,"h":121},
+	"sourceSize": {"w":119,"h":121}
+},
+{
+	"filename": "logo",
+	"frame": {"x":534,"y":1,"w":425,"h":358},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":425,"h":358},
+	"sourceSize": {"w":425,"h":358}
+}],
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "playcell_atlas.png",
+	"format": "RGBA8888",
+	"size": {"w":960,"h":483},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:26bfb8219411276594cc624956ee3529:af529e8b650e778fe00491dc711e3b45:ce309c5eac59c5e4981d481e5e2bf274$"
+}
+}

@@ -1,0 +1,83 @@
+
+jelly_skeleton.png
+size: 410,410
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jelly_body
+  rotate: false
+  xy: 2, 45
+  size: 188, 207
+  orig: 188, 207
+  offset: 0, 0
+  index: -1
+jelly_eye
+  rotate: false
+  xy: 130, 10
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+jelly_eyeclose01
+  rotate: true
+  xy: 192, 3
+  size: 121, 71
+  orig: 121, 71
+  offset: 0, 0
+  index: -1
+jelly_eyeclose02
+  rotate: true
+  xy: 266, 126
+  size: 126, 71
+  orig: 126, 71
+  offset: 0, 0
+  index: -1
+jelly_eyeclose03
+  rotate: true
+  xy: 192, 126
+  size: 126, 72
+  orig: 126, 72
+  offset: 0, 0
+  index: -1
+jelly_eyeclose04
+  rotate: false
+  xy: 265, 55
+  size: 126, 69
+  orig: 126, 69
+  offset: 0, 0
+  index: -1
+jelly_eyeshadow
+  rotate: true
+  xy: 279, 271
+  size: 137, 81
+  orig: 137, 81
+  offset: 0, 0
+  index: -1
+jelly_eyewhite
+  rotate: true
+  xy: 339, 143
+  size: 126, 69
+  orig: 126, 69
+  offset: 0, 0
+  index: -1
+jelly_shadow
+  rotate: false
+  xy: 2, 254
+  size: 275, 154
+  orig: 275, 154
+  offset: 0, 0
+  index: -1
+jelly_shine
+  rotate: true
+  xy: 362, 308
+  size: 100, 46
+  orig: 100, 46
+  offset: 0, 0
+  index: -1
+jelly_smile
+  rotate: false
+  xy: 2, 3
+  size: 126, 40
+  orig: 126, 40
+  offset: 0, 0
+  index: -1
